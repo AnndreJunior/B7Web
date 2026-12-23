@@ -1,0 +1,14 @@
+.footer {
+  border-top: 1px solid #0000007d;
+  background: #ffff;
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.footer > div {
+  margin: 6px;
+}
