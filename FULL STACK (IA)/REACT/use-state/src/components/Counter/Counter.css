@@ -1,0 +1,25 @@
+.contador {
+  border: 1px solid #000;
+  border-radius: 5px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contador-num {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.contador-botoes {
+  display: flex;
+  gap: 6px;
+}
+
+.contador-botoes > button {
+  width: 45px;
+}
