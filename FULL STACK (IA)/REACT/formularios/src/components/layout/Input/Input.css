@@ -1,0 +1,31 @@
+.input-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 2px;
+}
+
+.input-label {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.input-field {
+  border: 1px solid #cbd5e1;
+  font-size: 18px;
+  padding: 6px;
+  border-radius: 6px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.input-field:focus {
+  border-color: #417dff;
+  box-shadow: 0 0 3px 1px #004aea;
+}
+
+.input-error {
+  font-size: 16px;
+  color: #ff0000;
+}
